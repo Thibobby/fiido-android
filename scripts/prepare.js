@@ -98,6 +98,11 @@ else if (step === 'android'){
     path.join(root, 'android/app/src/main/java/fr/fiidoexplorer/app/MainActivity.java'));
   console.log('✔ rapport de plantage');
 
+  // 5 bis. Module « cockpit sur l'écran verrouillé »
+  fs.copyFileSync(path.join(root, 'resources/LockScreenPlugin.java'),
+    path.join(root, 'android/app/src/main/java/fr/fiidoexplorer/app/LockScreenPlugin.java'));
+  console.log('✔ cockpit sur l\'écran verrouillé');
+
   // 6. Textes de la notification « trajet en cours »
   edit(`${res}/values/strings.xml`, s => s.replace('</resources>',
     `    <string name="capacitor_background_geolocation_notification_channel_name">Trajet en cours</string>
