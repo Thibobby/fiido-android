@@ -1,6 +1,6 @@
 {
   "name": "fiido-explorer-apk",
-  "version": "0.12.2",
+  "version": "0.25.0",
   "private": true,
   "description": "Application Android de Fiido Explorer (Capacitor)",
   "dependencies": {
