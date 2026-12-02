@@ -22,6 +22,7 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
+        registerPlugin(LockScreenPlugin.class);   // cockpit sur l'écran verrouillé
         super.onCreate(savedInstanceState);
         final File crashFile = new File(getFilesDir(), "dernier-plantage.txt");
         final String version = appVersion();
